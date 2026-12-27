@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FF8C24;
+  --color-on-primary: #1A0B00;
+  --color-primary-container: #F97316;
+  --color-error: #F87171;
+  --color-surface: #14181C;
+  --color-surface-bright: #3B4756;
+  --color-surface-container-lowest: #0F1317;
+  --color-surface-container-low: #191F26;
+  --color-surface-container: #1F262E;
+  --color-surface-container-high: #27303A;
+  --color-surface-container-highest: #303A46;
+  --color-on-surface: #F3F5F7;
+  --color-on-surface-variant: #99AABB;
+  --color-outline: #67788A;
+  --color-outline-variant: #2C3440;
+  --color-scrim: #000000;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-body: "Raleway", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+    background-color: #14181C;
+    color: #F3F5F7;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
