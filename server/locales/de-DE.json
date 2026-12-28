@@ -45,9 +45,7 @@
     "likesBadgeSuffix": "LIKES",
     "seasonLabel": "Staffel",
     "seasonsLabel": "Staffeln",
-    "presentsLine": "PRÄSENTIERT",
-    "creditsTitle": "Videoclip-Quellen & Lizenzen",
-    "creditsBody": "Das Trailer-Material wird prozedural aus frei lizenzierten Clips zusammengestellt: Tears of Steel, Sintel & Big Buck Bunny (Blender Foundation, CC BY 3.0) sowie ausgewählte Clips von Pexels (Pexels-Lizenz). Die gesamte Filmmusik wird live per Web Audio API im Browser synthetisiert."
+    "presentsLine": "PRÄSENTIERT"
   },
   "studioNames": [
     "Nordhaven Film",

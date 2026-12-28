@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import type { CreditsInfo, LocaleSummary, MovieRecord, MoviesResponse } from '../../shared/types';
+import type { LocaleSummary, MovieRecord, MoviesResponse } from '../../shared/types';
 import { Toolbar } from './components/Toolbar';
 import { TableView } from './components/TableView';
 import { GalleryView } from './components/GalleryView';
@@ -22,7 +22,6 @@ const App: React.FC = () => {
   const galleryNextRef = useRef(1);
   const galleryBusyRef = useRef(false);
   const galleryAbortRef = useRef<AbortController | null>(null);
-  const [credits, setCredits] = useState<CreditsInfo | null>(null);
   const [exportState, setExportState] = useState<{ active: boolean; current: number; total: number; title: string } | null>(null);
   const exportAbortRef = useRef<AbortController | null>(null);
 
@@ -35,7 +34,6 @@ const App: React.FC = () => {
 
   useEffect(() => {
     fetch('/api/locales').then((r) => r.json()).then((d) => setLocales(d.locales)).catch(() => {});
-    fetch('/api/credits').then((r) => r.json()).then(setCredits).catch(() => {});
   }, []);
 
   const paramKey = `${locale}|${seed}|${likes}|${reviews}`;
@@ -108,16 +106,6 @@ const App: React.FC = () => {
           <GalleryView movies={galleryMovies} loading={galleryLoading} ui={ui} onLoadMore={() => loadGallery(false)} />
         )}
       </main>
-
-      <footer className="border-t border-outline-variant bg-surface-container-low py-5 text-[12px] text-on-surface-variant">
-        <div className="max-w-7xl mx-auto px-4 md:px-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
-          <div>
-            <p className="font-semibold text-on-surface">{ui.creditsTitle || 'Video Clip Sources & Licenses'}</p>
-            <p className="mt-0.5 max-w-3xl">{ui.creditsBody}</p>
-          </div>
-          {credits && <div className="shrink-0 font-mono text-[11px] text-primary tabular-nums">{credits.count} clips · {credits.totalSizeMB} MB</div>}
-        </div>
-      </footer>
     </div>
   );
 };

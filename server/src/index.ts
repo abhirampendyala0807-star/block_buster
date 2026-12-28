@@ -29,11 +29,6 @@ export function createApp() {
 
   app.get('/api/locales', (_req, res) => res.json({ locales: listLocaleSummaries() }));
 
-  app.get('/api/credits', (_req, res) => {
-    const { count, totalSizeMB } = getClipManifest();
-    res.json({ count, totalSizeMB });
-  });
-
   app.get('/api/movies', (req, res) => {
     const locale = getLocale(String(req.query.locale ?? 'en-US'));
     const seed = normalizeSeed(req.query.seed ?? '42');

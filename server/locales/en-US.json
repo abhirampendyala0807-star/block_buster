@@ -45,9 +45,7 @@
     "likesBadgeSuffix": "LIKES",
     "seasonLabel": "Season",
     "seasonsLabel": "Seasons",
-    "presentsLine": "PRESENTS",
-    "creditsTitle": "Video Clip Sources & Licenses",
-    "creditsBody": "Trailer footage is assembled procedurally from open-licensed and free stock clips: Tears of Steel, Sintel & Big Buck Bunny (Blender Foundation, CC BY 3.0) and curated stock footage from Pexels (Pexels License). All soundtrack audio is synthesized live in your browser via Web Audio API."
+    "presentsLine": "PRESENTS"
   },
   "studioNames": [
     "Northgate Pictures",

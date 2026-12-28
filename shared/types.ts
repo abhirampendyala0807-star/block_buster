@@ -21,11 +21,6 @@ export interface LocaleConfig extends LocaleSummary {
   criticOutlets: string[];
 }
 
-export interface CreditsInfo {
-  count: number;
-  totalSizeMB: number;
-}
-
 export interface ClipInfo {
   id: string;
   file: string;
@@ -40,8 +35,10 @@ export interface ClipInfo {
   sizeBytes: number;
 }
 
-export interface ClipManifest extends CreditsInfo {
+export interface ClipManifest {
   version: number;
+  count: number;
+  totalSizeMB: number;
   sources: Array<{ name: string; credit: string; url: string }>;
   clips: ClipInfo[];
 }
