@@ -20,7 +20,7 @@ const COLOR_GRADES: ColorGrade[] = [
 const TRANSITIONS: TransitionType[] = ['dip-black', 'crossfade', 'cut'];
 const TEXT_STYLES: TextAnimStyle[] = ['fade-scale', 'tracking-expand', 'split-curtain', 'kinetic-slide'];
 const FONTS = ['"Playfair Display", serif', '"Cinzel", serif', '"Bebas Neue", sans-serif', '"Montserrat", sans-serif', '"Oswald", sans-serif', '"Space Grotesk", sans-serif'];
-const ACCENTS = ['#FF8C24', '#f59e0b', '#38bdf8', '#ef4444', '#10b981', '#eab308', '#a855f7'];
+const ACCENTS = ['#00E054', '#f59e0b', '#38bdf8', '#ef4444', '#10b981', '#eab308', '#a855f7'];
 const SCALES: Record<string, number[]> = { minor: [0, 2, 3, 5, 7, 8, 10], dorian: [0, 2, 3, 5, 7, 9, 10], phrygian: [0, 1, 3, 5, 7, 8, 10], major: [0, 2, 4, 5, 7, 9, 11], lydian: [0, 2, 4, 6, 7, 9, 11] };
 const NOTES = ['C', 'C#', 'D', 'Eb', 'E', 'F', 'F#', 'G', 'Ab', 'A', 'Bb', 'B'];
 const cap = (s: string) => (s ? s[0].toUpperCase() + s.slice(1) : s);
